@@ -252,6 +252,18 @@
    "key": "DeepL",
    "ctl": 266,
    "created": "2026-11-29T12:30+05:00"
+  },
+  "267": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "ctl": 268,
+   "created": "2026-11-29T18:01+05:00"
+  },
+  "269": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "ctl": 270,
+   "created": "2026-11-29T18:03+05:00"
   }
  },
  "seen_news": [
@@ -357,7 +369,9 @@
   "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
   "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
  ],
  "tips_done": [
   "NotebookLM",
@@ -384,9 +398,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-09 15:00",
-  "2026-11-09 18:00",
-  "2026-11-09 20:00",
   "2026-11-10 09:00",
   "2026-11-10 12:30",
   "2026-11-10 15:00",
@@ -483,6 +494,9 @@
   "2026-11-28 18:00",
   "2026-11-28 20:00",
   "2026-11-29 09:00",
-  "2026-11-29 12:30"
+  "2026-11-29 12:30",
+  "2026-11-29 15:00",
+  "2026-11-29 18:00",
+  "2026-11-29 20:00"
  ]
 }
