@@ -234,6 +234,18 @@
    "key": "Remove.bg",
    "ctl": 260,
    "created": "2026-11-28T12:30+05:00"
+  },
+  "261": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "ctl": 262,
+   "created": "2026-11-29T09:01+05:00"
+  },
+  "263": {
+   "kind": "news",
+   "key": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "ctl": 264,
+   "created": "2026-11-29T09:02+05:00"
   }
  },
  "seen_news": [
@@ -337,7 +349,9 @@
   "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
   "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
   "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-  "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+  "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+  "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
  ],
  "tips_done": [
   "NotebookLM",
@@ -363,7 +377,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-09 09:00",
   "2026-11-09 12:30",
   "2026-11-09 15:00",
   "2026-11-09 18:00",
@@ -462,6 +475,7 @@
   "2026-11-28 12:30",
   "2026-11-28 15:00",
   "2026-11-28 18:00",
-  "2026-11-28 20:00"
+  "2026-11-28 20:00",
+  "2026-11-29 09:00"
  ]
 }
