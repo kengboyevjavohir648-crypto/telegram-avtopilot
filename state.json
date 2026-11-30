@@ -264,6 +264,18 @@
    "key": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
    "ctl": 270,
    "created": "2026-11-29T18:03+05:00"
+  },
+  "271": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+   "ctl": 272,
+   "created": "2026-11-30T09:01+05:00"
+  },
+  "273": {
+   "kind": "news",
+   "key": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+   "ctl": 274,
+   "created": "2026-11-30T09:03+05:00"
   }
  },
  "seen_news": [
@@ -371,7 +383,9 @@
   "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
   "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
   "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+  "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+  "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+  "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
  ],
  "tips_done": [
   "NotebookLM",
@@ -398,8 +412,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-10 09:00",
-  "2026-11-10 12:30",
   "2026-11-10 15:00",
   "2026-11-10 18:00",
   "2026-11-10 20:00",
@@ -497,6 +509,8 @@
   "2026-11-29 12:30",
   "2026-11-29 15:00",
   "2026-11-29 18:00",
-  "2026-11-29 20:00"
+  "2026-11-29 20:00",
+  "2026-11-30 09:00",
+  "2026-11-30 12:30"
  ]
 }
