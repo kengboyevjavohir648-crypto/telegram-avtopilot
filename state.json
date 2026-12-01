@@ -300,6 +300,12 @@
    "key": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
    "ctl": 283,
    "created": "2026-12-01T09:02+05:00"
+  },
+  "284": {
+   "kind": "tip",
+   "key": "ElevenLabs",
+   "ctl": 285,
+   "created": "2026-12-01T12:30+05:00"
   }
  },
  "seen_news": [
@@ -430,7 +436,8 @@
   "ChatPDF",
   "Bing Image Creator",
   "Remove.bg",
-  "DeepL"
+  "DeepL",
+  "ElevenLabs"
  ],
  "reels_done": [
   "01_top5_ai_2026.mp4",
@@ -440,8 +447,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-11 12:30",
-  "2026-11-11 15:00",
   "2026-11-11 18:00",
   "2026-11-11 20:00",
   "2026-11-12 09:00",
@@ -539,6 +544,8 @@
   "2026-11-30 15:00",
   "2026-11-30 18:00",
   "2026-11-30 20:00",
-  "2026-12-01 09:00"
+  "2026-12-01 09:00",
+  "2026-12-01 12:30",
+  "2026-12-01 15:00"
  ]
 }
