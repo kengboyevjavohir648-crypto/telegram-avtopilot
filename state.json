@@ -306,6 +306,18 @@
    "key": "ElevenLabs",
    "ctl": 285,
    "created": "2026-12-01T12:30+05:00"
+  },
+  "286": {
+   "kind": "news",
+   "key": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "ctl": 287,
+   "created": "2026-12-01T18:01+05:00"
+  },
+  "288": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "ctl": 289,
+   "created": "2026-12-01T18:03+05:00"
   }
  },
  "seen_news": [
@@ -419,7 +431,9 @@
   "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
   "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
   "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-  "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+  "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+  "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+  "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
  ],
  "tips_done": [
   "NotebookLM",
@@ -447,8 +461,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-11 18:00",
-  "2026-11-11 20:00",
   "2026-11-12 09:00",
   "2026-11-12 12:30",
   "2026-11-12 15:00",
@@ -546,6 +558,8 @@
   "2026-11-30 20:00",
   "2026-12-01 09:00",
   "2026-12-01 12:30",
-  "2026-12-01 15:00"
+  "2026-12-01 15:00",
+  "2026-12-01 18:00",
+  "2026-12-01 20:00"
  ]
 }
