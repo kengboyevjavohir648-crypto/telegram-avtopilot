@@ -360,6 +360,18 @@
    "key": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
    "ctl": 306,
    "created": "2026-12-04T09:02+05:00"
+  },
+  "308": {
+   "kind": "news",
+   "key": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "ctl": 309,
+   "created": "2026-12-04T18:00+05:00"
+  },
+  "310": {
+   "kind": "news",
+   "key": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "ctl": 311,
+   "created": "2026-12-04T18:00+05:00"
   }
  },
  "seen_news": [
@@ -483,7 +495,9 @@
   "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
   "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
   "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+  "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
  ],
  "tips_done": [
   "NotebookLM",
@@ -511,8 +525,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-14 18:00",
-  "2026-11-14 20:00",
   "2026-11-15 09:00",
   "2026-11-15 12:30",
   "2026-11-15 15:00",
@@ -610,6 +622,8 @@
   "2026-12-03 20:00",
   "2026-12-04 09:00",
   "2026-12-04 12:30",
-  "2026-12-04 15:00"
+  "2026-12-04 15:00",
+  "2026-12-04 18:00",
+  "2026-12-04 20:00"
  ]
 }
