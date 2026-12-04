@@ -348,6 +348,18 @@
    "key": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
    "ctl": 302,
    "created": "2026-12-03T18:48+05:00"
+  },
+  "303": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "ctl": 304,
+   "created": "2026-12-04T09:01+05:00"
+  },
+  "305": {
+   "kind": "news",
+   "key": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "ctl": 306,
+   "created": "2026-12-04T09:02+05:00"
   }
  },
  "seen_news": [
@@ -469,7 +481,9 @@
   "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
   "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
   "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+  "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+  "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
  ],
  "tips_done": [
   "NotebookLM",
@@ -497,7 +511,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-14 09:00",
   "2026-11-14 12:30",
   "2026-11-14 15:00",
   "2026-11-14 18:00",
@@ -596,6 +609,7 @@
   "2026-12-03 12:30",
   "2026-12-03 15:00",
   "2026-12-03 18:00",
-  "2026-12-03 20:00"
+  "2026-12-03 20:00",
+  "2026-12-04 09:00"
  ]
 }
