@@ -384,6 +384,12 @@
    "key": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "ctl": 315,
    "created": "2026-12-05T09:01+05:00"
+  },
+  "316": {
+   "kind": "tip",
+   "key": "Cleanup.pictures",
+   "ctl": 317,
+   "created": "2026-12-05T12:31+05:00"
   }
  },
  "seen_news": [
@@ -529,7 +535,8 @@
   "Bing Image Creator",
   "Remove.bg",
   "DeepL",
-  "ElevenLabs"
+  "ElevenLabs",
+  "Cleanup.pictures"
  ],
  "reels_done": [
   "01_top5_ai_2026.mp4",
@@ -539,7 +546,6 @@
  ],
  "queue_done": [],
  "slots_done": [
-  "2026-11-15 12:30",
   "2026-11-15 15:00",
   "2026-11-15 18:00",
   "2026-11-15 20:00",
@@ -638,6 +644,7 @@
   "2026-12-04 15:00",
   "2026-12-04 18:00",
   "2026-12-04 20:00",
-  "2026-12-05 09:00"
+  "2026-12-05 09:00",
+  "2026-12-05 12:30"
  ]
 }
